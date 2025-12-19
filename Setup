@@ -1,0 +1,11 @@
+# Клонируйте репозиторий
+git clone https://github.com/S-dkdn/Setup-?tab=readme-ov-file#setup-
+cd Setup
+
+# Добавьте ваши файлы в папку
+# (например, скопируйте туда .exe, .dmg файлы)
+
+# Добавьте файлы в Git
+git add .
+git commit -m ""
+git push origin main
